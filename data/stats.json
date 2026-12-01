@@ -1,41 +1,5 @@
 {
  "days": {
-  "2026-11-18": {
-   "duplicates": 4,
-   "failed": 0,
-   "published": 382,
-   "reasons": {
-    "تبلیغات عمومی": 6,
-    "لینک دعوت": 1
-   },
-   "rejected": 7,
-   "sources": {
-    "@IranianMinds": {
-     "duplicates": 1,
-     "failed": 0,
-     "published": 34,
-     "rejected": 1
-    },
-    "@Politicalnewschannell": {
-     "duplicates": 0,
-     "failed": 0,
-     "published": 146,
-     "rejected": 1
-    },
-    "@km_ap": {
-     "duplicates": 1,
-     "failed": 0,
-     "published": 129,
-     "rejected": 0
-    },
-    "@newscenter": {
-     "duplicates": 2,
-     "failed": 0,
-     "published": 73,
-     "rejected": 5
-    }
-   }
-  },
   "2026-11-19": {
    "duplicates": 1,
    "failed": 0,
@@ -518,6 +482,21 @@
      "rejected": 3
     }
    }
+  },
+  "2026-12-02": {
+   "duplicates": 0,
+   "failed": 0,
+   "published": 1,
+   "reasons": {},
+   "rejected": 0,
+   "sources": {
+    "@km_ap": {
+     "duplicates": 0,
+     "failed": 0,
+     "published": 1,
+     "rejected": 0
+    }
+   }
   }
  },
  "errors": [
@@ -527,8 +506,8 @@
    "t": "2026-11-21T22:08:13+00:00"
   }
  ],
- "last_publish": "2026-12-01T20:26:25+00:00",
- "last_run": "2026-12-01T20:26:25+00:00",
+ "last_publish": "2026-12-01T20:30:40+00:00",
+ "last_run": "2026-12-01T20:30:40+00:00",
  "recent_rejected": [
   {
    "detail": "",
