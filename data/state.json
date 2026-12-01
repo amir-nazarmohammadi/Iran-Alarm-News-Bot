@@ -11417,7 +11417,9 @@
       "hash": 7735363438333318869
     }
   },
-  "attempts": {},
+  "attempts": {
+    "@politicalnewschannell:47523": 1
+  },
   "alerts": {
     "source:@newscenter": "2026-11-21T22:08:13+00:00"
   },
