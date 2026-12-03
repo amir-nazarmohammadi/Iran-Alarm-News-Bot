@@ -485,8 +485,8 @@
   },
   "2026-12-03": {
    "duplicates": 2,
-   "failed": 0,
-   "published": 86,
+   "failed": 1,
+   "published": 88,
    "reasons": {
     "تبلیغات عمومی": 4
    },
@@ -500,14 +500,14 @@
     },
     "@Politicalnewschannell": {
      "duplicates": 0,
-     "failed": 0,
-     "published": 32,
+     "failed": 1,
+     "published": 33,
      "rejected": 1
     },
     "@km_ap": {
      "duplicates": 0,
      "failed": 0,
-     "published": 19,
+     "published": 20,
      "rejected": 0
     },
     "@newscenter2020": {
@@ -524,10 +524,15 @@
    "msg": "ValueError: No user has \"newscenter\" as username",
    "scope": "@newscenter",
    "t": "2026-11-21T22:08:13+00:00"
+  },
+  {
+   "msg": "پیام 47732 رد شد: نامشخص",
+   "scope": "@Politicalnewschannell",
+   "t": "2026-12-03T18:28:02+00:00"
   }
  ],
- "last_publish": "2026-12-03T17:58:00+00:00",
- "last_run": "2026-12-03T17:58:00+00:00",
+ "last_publish": "2026-12-03T18:29:20+00:00",
+ "last_run": "2026-12-03T18:29:20+00:00",
  "recent_rejected": [
   {
    "detail": "",
