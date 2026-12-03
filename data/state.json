@@ -1,9 +1,9 @@
 {
   "last_ids": {
-    "@politicalnewschannell": 47713,
+    "@politicalnewschannell": 47714,
     "@km_ap": 238792,
-    "@iranianminds": 33386,
-    "@newscenter2020": 78528
+    "@iranianminds": 33390,
+    "@newscenter2020": 78581
   },
   "fingerprints": [
     "916380b5838adf6c974a48f6d4377cb8d1537f074301f92dcafb1cf73d3c015c",
@@ -11670,7 +11670,20 @@
     "d835e9abc72e606990780ca015e574bf6278c83d50229ff4f6b276464671acda",
     "1dea2a9dabce5129d2f54e49a533a9c461a66410e9feb63962d53093d5d30405",
     "42da1c48ad9b27b3993fcb8584455c8c7d858bd10e5a141baaa82b60b1003463",
-    "648f63ddf7b4d7e19dfd691f2b7c3302431dce2d7101730712a2fb3e67398314"
+    "648f63ddf7b4d7e19dfd691f2b7c3302431dce2d7101730712a2fb3e67398314",
+    "bd354d8fd4da1bdb01053688c003508bc80292a7133927027f5a1a4200c4a95d",
+    "bb4636a6331e348dfc04c28e6bdbefa0cc532350fed85420994e6a09ea3c9dd9",
+    "0b789839d020714c23cd4315d9b74ea521438eaf3bff532e8dbc4f11880dbe96",
+    "7844db364fdcfcd5aee1e992c01db1e06ad56707d31b675edfa591f42c5aa2db",
+    "207946a57d0b7d88c474da71c269a5614b8c1a02748fd989d17213bfc57b13a1",
+    "3810bba54bcddc63694a530fa7058a8d4f4b7baf05fbbc992d7633860cdb7e39",
+    "dcf3a4b6272ead9fea059b97ae471eede455b41e0077fe1138be3b9c17a135f5",
+    "8df71b8d6c189f074ec4a94407a1dde6694ba058d769375459fdd6744d47b609",
+    "af9b2350019f4575aedde32cabd88b2efb72126b133a74f71707665c781a3402",
+    "17dc98d7664dcc5e8cba86f9061e77e75c823541caad2aa137b81a3014563696",
+    "2c58c27abc5c89652b29b3af0dd33f9ae662e815974cf6a629d1a1e3b9564592",
+    "6dc5b09c0c5fcfef2f0416eea77b77975480281188f881bc7478137b911d1fce",
+    "eac121d6f851f4f73ca2d50d202fd60ce9f96cdc20c1025f8e7f512cd90b3eff"
   ],
   "entities": {
     "@politicalnewschannell": {
@@ -11693,8 +11706,7 @@
   "attempts": {
     "@politicalnewschannell:47523": 1,
     "@politicalnewschannell:47525": 1,
-    "@politicalnewschannell:47526": 1,
-    "@iranianminds:33387": 1
+    "@politicalnewschannell:47526": 1
   },
   "alerts": {
     "source:@newscenter": "2026-11-21T22:08:13+00:00"
