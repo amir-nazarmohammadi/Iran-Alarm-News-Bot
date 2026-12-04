@@ -485,7 +485,7 @@
   "2026-12-04": {
    "duplicates": 3,
    "failed": 0,
-   "published": 304,
+   "published": 308,
    "reasons": {
     "تبلیغات عمومی": 6,
     "دعوت تبلیغاتی": 1,
@@ -502,13 +502,13 @@
     "@Politicalnewschannell": {
      "duplicates": 1,
      "failed": 0,
-     "published": 144,
+     "published": 146,
      "rejected": 1
     },
     "@km_ap": {
      "duplicates": 0,
      "failed": 0,
-     "published": 61,
+     "published": 63,
      "rejected": 0
     },
     "@newscenter2020": {
@@ -542,8 +542,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-04T20:04:38+00:00",
- "last_run": "2026-12-04T20:04:38+00:00",
+ "last_publish": "2026-12-04T20:09:30+00:00",
+ "last_run": "2026-12-04T20:09:30+00:00",
  "recent_rejected": [
   {
    "detail": "",
