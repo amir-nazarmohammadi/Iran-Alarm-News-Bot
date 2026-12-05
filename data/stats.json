@@ -477,20 +477,20 @@
   "2026-12-06": {
    "duplicates": 1,
    "failed": 0,
-   "published": 9,
+   "published": 11,
    "reasons": {},
    "rejected": 0,
    "sources": {
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 3,
+     "published": 4,
      "rejected": 0
     },
     "@km_ap": {
      "duplicates": 0,
      "failed": 0,
-     "published": 3,
+     "published": 4,
      "rejected": 0
     },
     "@newscenter2020": {
@@ -524,8 +524,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-05T21:12:18+00:00",
- "last_run": "2026-12-05T21:12:18+00:00",
+ "last_publish": "2026-12-05T21:17:16+00:00",
+ "last_run": "2026-12-05T21:17:16+00:00",
  "recent_rejected": [
   {
    "detail": "",
