@@ -477,7 +477,7 @@
   "2026-12-06": {
    "duplicates": 1,
    "failed": 0,
-   "published": 8,
+   "published": 9,
    "reasons": {},
    "rejected": 0,
    "sources": {
@@ -490,7 +490,7 @@
     "@km_ap": {
      "duplicates": 0,
      "failed": 0,
-     "published": 2,
+     "published": 3,
      "rejected": 0
     },
     "@newscenter2020": {
@@ -524,8 +524,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-05T21:07:15+00:00",
- "last_run": "2026-12-05T21:07:15+00:00",
+ "last_publish": "2026-12-05T21:12:18+00:00",
+ "last_run": "2026-12-05T21:12:18+00:00",
  "recent_rejected": [
   {
    "detail": "",
