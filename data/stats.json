@@ -477,23 +477,29 @@
   "2026-12-06": {
    "duplicates": 1,
    "failed": 0,
-   "published": 38,
+   "published": 43,
    "reasons": {
     "تبلیغات عمومی": 2,
     "قمار و شرط‌بندی": 1
    },
    "rejected": 3,
    "sources": {
+    "@IranianMinds": {
+     "duplicates": 0,
+     "failed": 0,
+     "published": 2,
+     "rejected": 0
+    },
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 16,
+     "published": 17,
      "rejected": 1
     },
     "@km_ap": {
      "duplicates": 0,
      "failed": 0,
-     "published": 10,
+     "published": 12,
      "rejected": 0
     },
     "@newscenter2020": {
@@ -527,8 +533,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-06T05:51:33+00:00",
- "last_run": "2026-12-06T05:51:33+00:00",
+ "last_publish": "2026-12-06T05:56:47+00:00",
+ "last_run": "2026-12-06T05:56:47+00:00",
  "recent_rejected": [
   {
    "detail": "",
