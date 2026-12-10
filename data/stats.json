@@ -475,7 +475,7 @@
   "2026-12-10": {
    "duplicates": 1,
    "failed": 0,
-   "published": 112,
+   "published": 114,
    "reasons": {
     "قمار و شرط‌بندی": 2,
     "لینک دعوت": 1
@@ -485,7 +485,7 @@
     "@IranianMinds": {
      "duplicates": 0,
      "failed": 0,
-     "published": 16,
+     "published": 17,
      "rejected": 0
     },
     "@Politicalnewschannell": {
@@ -503,7 +503,7 @@
     "@newscenter2020": {
      "duplicates": 0,
      "failed": 0,
-     "published": 29,
+     "published": 30,
      "rejected": 3
     }
    }
@@ -531,8 +531,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-10T11:35:47+00:00",
- "last_run": "2026-12-10T11:35:47+00:00",
+ "last_publish": "2026-12-10T11:50:35+00:00",
+ "last_run": "2026-12-10T11:50:35+00:00",
  "recent_rejected": [
   {
    "detail": "",
