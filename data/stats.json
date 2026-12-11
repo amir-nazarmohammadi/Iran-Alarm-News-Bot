@@ -475,7 +475,7 @@
   "2026-12-11": {
    "duplicates": 1,
    "failed": 0,
-   "published": 116,
+   "published": 118,
    "reasons": {
     "تبلیغات عمومی": 1,
     "قمار و شرط‌بندی": 2
@@ -491,7 +491,7 @@
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 35,
+     "published": 36,
      "rejected": 0
     },
     "@km_ap": {
@@ -503,7 +503,7 @@
     "@newscenter2020": {
      "duplicates": 0,
      "failed": 0,
-     "published": 24,
+     "published": 25,
      "rejected": 2
     }
    }
@@ -531,8 +531,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-11T09:10:19+00:00",
- "last_run": "2026-12-11T09:10:19+00:00",
+ "last_publish": "2026-12-11T09:14:52+00:00",
+ "last_run": "2026-12-11T09:14:52+00:00",
  "recent_rejected": [
   {
    "detail": "",
