@@ -475,24 +475,24 @@
   "2026-12-16": {
    "duplicates": 2,
    "failed": 0,
-   "published": 268,
+   "published": 274,
    "reasons": {
     "تبلیغات عمومی": 2,
     "دعوت تبلیغاتی": 1,
-    "قمار و شرط‌بندی": 4
+    "قمار و شرط‌بندی": 5
    },
-   "rejected": 7,
+   "rejected": 8,
    "sources": {
     "@IranianMinds": {
      "duplicates": 1,
      "failed": 0,
-     "published": 39,
+     "published": 41,
      "rejected": 1
     },
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 135,
+     "published": 137,
      "rejected": 1
     },
     "@km_ap": {
@@ -504,8 +504,8 @@
     "@newscenter2020": {
      "duplicates": 1,
      "failed": 0,
-     "published": 42,
-     "rejected": 4
+     "published": 44,
+     "rejected": 5
     }
    }
   }
@@ -532,16 +532,9 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-16T19:48:35+00:00",
- "last_run": "2026-12-16T19:48:35+00:00",
+ "last_publish": "2026-12-16T19:53:37+00:00",
+ "last_run": "2026-12-16T19:53:37+00:00",
  "recent_rejected": [
-  {
-   "detail": "",
-   "reason": "قمار و شرط‌بندی",
-   "snippet": "🏀🏐🎾پیشبینی ورزشی و کازینو❤️♠️🎲 💯😉👈فقط سایت معتبر و مطمئن ریتزوبت ⭐️ 🟥🟥🟥🟥 بونوس اولین واریز 👑 🟥🟥🟥🟥 ور",
-   "source": "@newscenter2020",
-   "t": "2026-12-09T21:27:44+00:00"
-  },
   {
    "detail": "",
    "reason": "قمار و شرط‌بندی",
@@ -744,6 +737,13 @@
    "snippet": "⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅ بیمه‌ی باخت پلی میان کارب",
    "source": "@IranianMinds",
    "t": "2026-12-16T18:55:37+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "قمار و شرط‌بندی",
+   "snippet": "🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰 ⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش",
+   "source": "@newscenter2020",
+   "t": "2026-12-16T19:53:36+00:00"
   }
  ],
  "version": 1
