@@ -473,27 +473,27 @@
    }
   },
   "2026-12-17": {
-   "duplicates": 7,
+   "duplicates": 8,
    "failed": 0,
-   "published": 364,
+   "published": 367,
    "reasons": {
     "تبلیغات عمومی": 2,
-    "دعوت تبلیغاتی": 3,
+    "دعوت تبلیغاتی": 4,
     "قمار و شرط‌بندی": 1,
     "لینک دعوت": 5
    },
-   "rejected": 11,
+   "rejected": 12,
    "sources": {
     "@IranianMinds": {
      "duplicates": 1,
      "failed": 0,
-     "published": 42,
+     "published": 43,
      "rejected": 2
     },
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 157,
+     "published": 158,
      "rejected": 0
     },
     "@km_ap": {
@@ -503,10 +503,10 @@
      "rejected": 0
     },
     "@newscenter2020": {
-     "duplicates": 4,
+     "duplicates": 5,
      "failed": 0,
-     "published": 83,
-     "rejected": 9
+     "published": 84,
+     "rejected": 10
     }
    }
   }
@@ -533,16 +533,9 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-17T19:17:02+00:00",
- "last_run": "2026-12-17T19:17:02+00:00",
+ "last_publish": "2026-12-17T19:22:00+00:00",
+ "last_run": "2026-12-17T19:22:00+00:00",
  "recent_rejected": [
-  {
-   "detail": "",
-   "reason": "لینک دعوت",
-   "snippet": "💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️ت",
-   "source": "@newscenter2020",
-   "t": "2026-12-11T21:23:13+00:00"
-  },
   {
    "detail": "",
    "reason": "دعوت تبلیغاتی",
@@ -745,6 +738,13 @@
    "snippet": "🚨 امتحانات مدارس و دانشگاه‌ها مجازی شد؟؟👇 https://t.me/+LbJrQXLN1C8wY2M0",
    "source": "@newscenter2020",
    "t": "2026-12-17T19:06:27+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "دعوت تبلیغاتی",
+   "snippet": "​📌 جهت دریافت کانفیگ تست رایگان وارد ربات زیر شوید: 💎 @AbcCloud_Bot",
+   "source": "@newscenter2020",
+   "t": "2026-12-17T19:22:00+00:00"
   }
  ],
  "version": 1
