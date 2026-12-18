@@ -474,26 +474,26 @@
    }
   },
   "2026-12-18": {
-   "duplicates": 2,
+   "duplicates": 3,
    "failed": 0,
-   "published": 268,
+   "published": 270,
    "reasons": {
-    "تبلیغات VPN و پروکسی": 1,
+    "تبلیغات VPN و پروکسی": 2,
     "تبلیغات عمومی": 2,
     "دعوت تبلیغاتی": 1
    },
-   "rejected": 4,
+   "rejected": 5,
    "sources": {
     "@IranianMinds": {
-     "duplicates": 0,
+     "duplicates": 1,
      "failed": 0,
-     "published": 38,
-     "rejected": 1
+     "published": 39,
+     "rejected": 2
     },
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 125,
+     "published": 126,
      "rejected": 0
     },
     "@km_ap": {
@@ -533,16 +533,9 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-18T15:18:06+00:00",
- "last_run": "2026-12-18T15:18:06+00:00",
+ "last_publish": "2026-12-18T15:23:16+00:00",
+ "last_run": "2026-12-18T15:23:16+00:00",
  "recent_rejected": [
-  {
-   "detail": "",
-   "reason": "قمار و شرط‌بندی",
-   "snippet": "❤️‍🔥 هر روز با 🟥🟥🟥 بازگشت نقدی در فارس بت! 💰 🎰 دیروز شانس نداشتی؟ امروز بخشی از پولت رو پس بگیر! ⚡️ ",
-   "source": "@newscenter2020",
-   "t": "2026-12-14T23:28:06+00:00"
-  },
   {
    "detail": "",
    "reason": "قمار و شرط‌بندی",
@@ -745,6 +738,13 @@
    "snippet": "دبیر انجمن تولیدکنندگان زنجیره‌ای گوشت مرغ: به علت بالا رفتن قیمت مرغ، تقاضا برای خریدش نسبت به پارس",
    "source": "@newscenter2020",
    "t": "2026-12-18T13:28:01+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "تبلیغات VPN و پروکسی",
+   "snippet": "1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 1️⃣ 🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!) 1️⃣ کد هد",
+   "source": "@IranianMinds",
+   "t": "2026-12-18T15:23:15+00:00"
   }
  ],
  "version": 1
