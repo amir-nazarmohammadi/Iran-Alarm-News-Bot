@@ -476,7 +476,7 @@
    }
   },
   "2026-12-19": {
-   "duplicates": 2,
+   "duplicates": 3,
    "failed": 0,
    "published": 177,
    "reasons": {
@@ -503,7 +503,7 @@
      "rejected": 0
     },
     "@newscenter2020": {
-     "duplicates": 1,
+     "duplicates": 2,
      "failed": 0,
      "published": 31,
      "rejected": 0
@@ -534,7 +534,7 @@
   }
  ],
  "last_publish": "2026-12-19T11:30:09+00:00",
- "last_run": "2026-12-19T11:30:09+00:00",
+ "last_run": "2026-12-19T11:35:06+00:00",
  "recent_rejected": [
   {
    "detail": "",
