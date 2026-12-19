@@ -478,15 +478,15 @@
   "2026-12-19": {
    "duplicates": 11,
    "failed": 0,
-   "published": 342,
+   "published": 347,
    "reasons": {
     "تبلیغات VPN و پروکسی": 1,
     "تبلیغات عمومی": 1,
     "دعوت تبلیغاتی": 3,
     "قمار و شرط‌بندی": 2,
-    "لینک دعوت": 1
+    "لینک دعوت": 2
    },
-   "rejected": 8,
+   "rejected": 9,
    "sources": {
     "@IranianMinds": {
      "duplicates": 2,
@@ -497,20 +497,20 @@
     "@Politicalnewschannell": {
      "duplicates": 1,
      "failed": 0,
-     "published": 137,
+     "published": 138,
      "rejected": 1
     },
     "@km_ap": {
      "duplicates": 0,
      "failed": 0,
-     "published": 89,
+     "published": 90,
      "rejected": 0
     },
     "@newscenter2020": {
      "duplicates": 8,
      "failed": 0,
-     "published": 71,
-     "rejected": 5
+     "published": 74,
+     "rejected": 6
     }
    }
   }
@@ -537,16 +537,9 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-19T18:15:24+00:00",
- "last_run": "2026-12-19T18:15:24+00:00",
+ "last_publish": "2026-12-19T18:20:29+00:00",
+ "last_run": "2026-12-19T18:20:29+00:00",
  "recent_rejected": [
-  {
-   "detail": "",
-   "reason": "لینک دعوت",
-   "snippet": "این همون فرصتیه که منتظرش بودی💯 نمونه ی مشابه این هدایا رو هیچ جای دنیا پیدا نمیکنی❤️‍🔥 https://t.me",
-   "source": "@IranianMinds",
-   "t": "2026-12-16T23:13:42+00:00"
-  },
   {
    "detail": "",
    "reason": "قمار و شرط‌بندی",
@@ -749,6 +742,13 @@
    "snippet": "​📌 جهت دریافت کانفیگ تست رایگان وارد ربات زیر شوید: 💎 @AbcCloud_Bot",
    "source": "@newscenter2020",
    "t": "2026-12-19T18:15:24+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "لینک دعوت",
+   "snippet": "🚨 وضعیت تعطیلی مدارس تو دی ماه مشخص شد👇 https://t.me/+PcF2vniUSG8xMDY0",
+   "source": "@newscenter2020",
+   "t": "2026-12-19T18:20:29+00:00"
   }
  ],
  "version": 1
