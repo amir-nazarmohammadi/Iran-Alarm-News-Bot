@@ -478,14 +478,15 @@
   "2026-12-19": {
    "duplicates": 6,
    "failed": 0,
-   "published": 317,
+   "published": 320,
    "reasons": {
     "تبلیغات VPN و پروکسی": 1,
     "تبلیغات عمومی": 1,
+    "دعوت تبلیغاتی": 1,
     "قمار و شرط‌بندی": 1,
     "لینک دعوت": 1
    },
-   "rejected": 4,
+   "rejected": 5,
    "sources": {
     "@IranianMinds": {
      "duplicates": 1,
@@ -496,7 +497,7 @@
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 128,
+     "published": 130,
      "rejected": 1
     },
     "@km_ap": {
@@ -508,8 +509,8 @@
     "@newscenter2020": {
      "duplicates": 5,
      "failed": 0,
-     "published": 60,
-     "rejected": 2
+     "published": 61,
+     "rejected": 3
     }
    }
   }
@@ -536,16 +537,9 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-19T17:41:45+00:00",
- "last_run": "2026-12-19T17:41:45+00:00",
+ "last_publish": "2026-12-19T17:45:27+00:00",
+ "last_run": "2026-12-19T17:45:27+00:00",
  "recent_rejected": [
-  {
-   "detail": "",
-   "reason": "دعوت تبلیغاتی",
-   "snippet": "اسنوا دست پُـر رسید!🎉 در جشنواره پاییز، با خرید محصولات اسنوا بدون قرعه کشی، هدیه بگیرید. 🎁 با خرید ",
-   "source": "@km_ap",
-   "t": "2026-12-16T18:55:01+00:00"
-  },
   {
    "detail": "",
    "reason": "قمار و شرط‌بندی",
@@ -748,6 +742,13 @@
    "snippet": "🚨 وضعیت تعطیلی مدارس تو دی ماه مشخص شد👇 https://t.me/+PcF2vniUSG8xMDY0",
    "source": "@newscenter2020",
    "t": "2026-12-19T17:37:53+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "دعوت تبلیغاتی",
+   "snippet": "​📌 جهت دریافت کانفیگ تست رایگان وارد ربات زیر شوید: 💎 @AbcCloud_Bot",
+   "source": "@newscenter2020",
+   "t": "2026-12-19T17:45:24+00:00"
   }
  ],
  "version": 1
