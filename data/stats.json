@@ -480,18 +480,18 @@
   "2026-12-20": {
    "duplicates": 4,
    "failed": 0,
-   "published": 339,
+   "published": 342,
    "reasons": {
     "تبلیغات VPN و پروکسی": 1,
-    "تبلیغات عمومی": 1,
+    "تبلیغات عمومی": 2,
     "قمار و شرط‌بندی": 1
    },
-   "rejected": 3,
+   "rejected": 4,
    "sources": {
     "@IranianMinds": {
      "duplicates": 1,
      "failed": 0,
-     "published": 43,
+     "published": 44,
      "rejected": 0
     },
     "@Politicalnewschannell": {
@@ -503,14 +503,14 @@
     "@km_ap": {
      "duplicates": 0,
      "failed": 0,
-     "published": 63,
+     "published": 64,
      "rejected": 0
     },
     "@newscenter2020": {
      "duplicates": 3,
      "failed": 0,
-     "published": 56,
-     "rejected": 1
+     "published": 57,
+     "rejected": 2
     }
    }
   }
@@ -537,16 +537,9 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-20T16:57:17+00:00",
- "last_run": "2026-12-20T16:57:17+00:00",
+ "last_publish": "2026-12-20T17:08:22+00:00",
+ "last_run": "2026-12-20T17:08:22+00:00",
  "recent_rejected": [
-  {
-   "detail": "",
-   "reason": "دعوت تبلیغاتی",
-   "snippet": "​📌 جهت دریافت کانفیگ تست رایگان وارد ربات زیر شوید: 💎 @AbcCloud_Bot",
-   "source": "@newscenter2020",
-   "t": "2026-12-17T19:01:27+00:00"
-  },
   {
    "detail": "",
    "reason": "لینک دعوت",
@@ -749,6 +742,13 @@
    "snippet": "🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰 ⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش",
    "source": "@newscenter2020",
    "t": "2026-12-20T15:51:53+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "تبلیغات عمومی",
+   "snippet": "🍉 یلدا مبارک؛ با یه سورپرایز ویژه از طرف Goorba VPN! 🐱🫰 امسال به مناسبت شب یلدا، تصمیم گرفتیم ۸ هدیه",
+   "source": "@newscenter2020",
+   "t": "2026-12-20T17:08:22+00:00"
   }
  ],
  "version": 1
