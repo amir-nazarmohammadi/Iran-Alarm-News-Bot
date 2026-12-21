@@ -480,9 +480,11 @@
   "2026-12-21": {
    "duplicates": 1,
    "failed": 0,
-   "published": 53,
-   "reasons": {},
-   "rejected": 0,
+   "published": 55,
+   "reasons": {
+    "دعوت تبلیغاتی": 1
+   },
+   "rejected": 1,
    "sources": {
     "@IranianMinds": {
      "duplicates": 0,
@@ -493,8 +495,8 @@
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 9,
-     "rejected": 0
+     "published": 10,
+     "rejected": 1
     },
     "@km_ap": {
      "duplicates": 0,
@@ -505,7 +507,7 @@
     "@newscenter2020": {
      "duplicates": 1,
      "failed": 0,
-     "published": 19,
+     "published": 20,
      "rejected": 0
     }
    }
@@ -533,16 +535,9 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-21T06:55:38+00:00",
- "last_run": "2026-12-21T06:55:38+00:00",
+ "last_publish": "2026-12-21T07:00:37+00:00",
+ "last_run": "2026-12-21T07:00:37+00:00",
  "recent_rejected": [
-  {
-   "detail": "",
-   "reason": "قمار و شرط‌بندی",
-   "snippet": "🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰 ⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش",
-   "source": "@newscenter2020",
-   "t": "2026-12-17T19:31:26+00:00"
-  },
   {
    "detail": "",
    "reason": "لینک دعوت",
@@ -745,6 +740,13 @@
    "snippet": "🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰 ⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش",
    "source": "@newscenter2020",
    "t": "2026-12-20T19:52:24+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "دعوت تبلیغاتی",
+   "snippet": "🇮🇷 تبز می‌گوید قادر به تأیید گزارش‌ها درباره افزایش چشمگیر شلیک موشک‌های کروز ضدکشتی نیروی دریایی سپ",
+   "source": "@Politicalnewschannell",
+   "t": "2026-12-21T07:00:36+00:00"
   }
  ],
  "version": 1
