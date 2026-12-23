@@ -483,7 +483,7 @@
   "2026-12-23": {
    "duplicates": 3,
    "failed": 0,
-   "published": 209,
+   "published": 210,
    "reasons": {
     "تبلیغات VPN و پروکسی": 1,
     "تبلیغات عمومی": 5
@@ -493,7 +493,7 @@
     "@IranianMinds": {
      "duplicates": 1,
      "failed": 0,
-     "published": 30,
+     "published": 31,
      "rejected": 1
     },
     "@Politicalnewschannell": {
@@ -539,8 +539,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-23T11:00:10+00:00",
- "last_run": "2026-12-23T11:00:10+00:00",
+ "last_publish": "2026-12-23T11:05:09+00:00",
+ "last_run": "2026-12-23T11:05:09+00:00",
  "recent_rejected": [
   {
    "detail": "",
