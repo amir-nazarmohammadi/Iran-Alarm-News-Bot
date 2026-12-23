@@ -483,36 +483,36 @@
   "2026-12-23": {
    "duplicates": 3,
    "failed": 0,
-   "published": 255,
+   "published": 286,
    "reasons": {
     "تبلیغات VPN و پروکسی": 1,
-    "تبلیغات عمومی": 5
+    "تبلیغات عمومی": 7
    },
-   "rejected": 6,
+   "rejected": 8,
    "sources": {
     "@IranianMinds": {
      "duplicates": 1,
      "failed": 0,
-     "published": 42,
+     "published": 49,
      "rejected": 1
     },
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 104,
+     "published": 114,
      "rejected": 0
     },
     "@km_ap": {
      "duplicates": 1,
      "failed": 0,
-     "published": 59,
+     "published": 67,
      "rejected": 1
     },
     "@newscenter2020": {
      "duplicates": 1,
      "failed": 0,
-     "published": 50,
-     "rejected": 4
+     "published": 56,
+     "rejected": 6
     }
    }
   }
@@ -539,23 +539,9 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-23T13:45:13+00:00",
- "last_run": "2026-12-23T13:45:13+00:00",
+ "last_publish": "2026-12-23T15:46:14+00:00",
+ "last_run": "2026-12-23T15:46:14+00:00",
  "recent_rejected": [
-  {
-   "detail": "",
-   "reason": "دعوت تبلیغاتی",
-   "snippet": "​📌 جهت دریافت کانفیگ تست رایگان وارد ربات زیر شوید: 💎 @AbcCloud_Bot",
-   "source": "@newscenter2020",
-   "t": "2026-12-19T18:15:24+00:00"
-  },
-  {
-   "detail": "",
-   "reason": "لینک دعوت",
-   "snippet": "🚨 وضعیت تعطیلی مدارس تو دی ماه مشخص شد👇 https://t.me/+PcF2vniUSG8xMDY0",
-   "source": "@newscenter2020",
-   "t": "2026-12-19T18:20:29+00:00"
-  },
   {
    "detail": "",
    "reason": "لینک دعوت",
@@ -751,6 +737,20 @@
    "snippet": "رهبری: امسال ایرانیان روز پدر را در حالی درک می‌کنند که پدر مهربان و دلسوز ایشان در جوار رحمت الهی ا",
    "source": "@km_ap",
    "t": "2026-12-23T10:55:09+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "تبلیغات عمومی",
+   "snippet": "⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ آلومینیوم اراک - تراکتور 🌎 ساعت ۱۵:۰۰ ⚽️ ملوان - استقلال 🌎 ",
+   "source": "@newscenter2020",
+   "t": "2026-12-23T15:46:11+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "تبلیغات عمومی",
+   "snippet": "🎁🎄 سورپرایز کریسمسی بری‌بت؛ 0️⃣2️⃣🔤 شارژ اضافه! 🎁🎄 💰 کریسمس امسال با یک هدیه ویژه از بری‌بت هیجان‌ان",
+   "source": "@newscenter2020",
+   "t": "2026-12-23T15:46:13+00:00"
   }
  ],
  "version": 1
