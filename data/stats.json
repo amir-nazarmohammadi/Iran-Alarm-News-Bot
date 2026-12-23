@@ -483,30 +483,30 @@
   "2026-12-23": {
    "duplicates": 3,
    "failed": 0,
-   "published": 202,
+   "published": 206,
    "reasons": {
     "تبلیغات VPN و پروکسی": 1,
-    "تبلیغات عمومی": 4
+    "تبلیغات عمومی": 5
    },
-   "rejected": 5,
+   "rejected": 6,
    "sources": {
     "@IranianMinds": {
      "duplicates": 1,
      "failed": 0,
-     "published": 27,
+     "published": 29,
      "rejected": 1
     },
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 86,
+     "published": 88,
      "rejected": 0
     },
     "@km_ap": {
      "duplicates": 1,
      "failed": 0,
      "published": 46,
-     "rejected": 0
+     "rejected": 1
     },
     "@newscenter2020": {
      "duplicates": 1,
@@ -539,16 +539,9 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-23T10:50:08+00:00",
- "last_run": "2026-12-23T10:50:08+00:00",
+ "last_publish": "2026-12-23T10:55:15+00:00",
+ "last_run": "2026-12-23T10:55:15+00:00",
  "recent_rejected": [
-  {
-   "detail": "",
-   "reason": "قمار و شرط‌بندی",
-   "snippet": "⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅ بیمه‌ی باخت پلی میان کارب",
-   "source": "@IranianMinds",
-   "t": "2026-12-19T18:05:37+00:00"
-  },
   {
    "detail": "",
    "reason": "دعوت تبلیغاتی",
@@ -751,6 +744,13 @@
    "snippet": "⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ آلومینیوم اراک - تراکتور 🌎 ساعت ۱۵:۰۰ ⚽️ ملوان - استقلال 🌎 ",
    "source": "@newscenter2020",
    "t": "2026-12-23T06:25:28+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "تبلیغات عمومی",
+   "snippet": "رهبری: امسال ایرانیان روز پدر را در حالی درک می‌کنند که پدر مهربان و دلسوز ایشان در جوار رحمت الهی ا",
+   "source": "@km_ap",
+   "t": "2026-12-23T10:55:09+00:00"
   }
  ],
  "version": 1
