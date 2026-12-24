@@ -482,17 +482,17 @@
   "2026-12-24": {
    "duplicates": 5,
    "failed": 0,
-   "published": 330,
+   "published": 334,
    "reasons": {
     "تبلیغات عمومی": 9,
-    "لینک دعوت": 2
+    "لینک دعوت": 3
    },
-   "rejected": 11,
+   "rejected": 12,
    "sources": {
     "@IranianMinds": {
      "duplicates": 1,
      "failed": 0,
-     "published": 55,
+     "published": 57,
      "rejected": 3
     },
     "@Politicalnewschannell": {
@@ -504,14 +504,14 @@
     "@km_ap": {
      "duplicates": 1,
      "failed": 0,
-     "published": 94,
+     "published": 95,
      "rejected": 1
     },
     "@newscenter2020": {
      "duplicates": 3,
      "failed": 0,
-     "published": 55,
-     "rejected": 6
+     "published": 56,
+     "rejected": 7
     }
    }
   }
@@ -538,16 +538,9 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-24T18:31:09+00:00",
- "last_run": "2026-12-24T18:31:09+00:00",
+ "last_publish": "2026-12-24T18:35:57+00:00",
+ "last_run": "2026-12-24T18:35:57+00:00",
  "recent_rejected": [
-  {
-   "detail": "",
-   "reason": "لینک دعوت",
-   "snippet": "🎓مدارک رسمی «دیپلم تا دکتری» در ۱۰ روز! ✅ قانونی، قابل استعلام، غیرحضوری ✅ مناسب مهاجرت، استخدام، ار",
-   "source": "@km_ap",
-   "t": "2026-12-21T20:46:53+00:00"
-  },
   {
    "detail": "",
    "reason": "لینک دعوت",
@@ -750,6 +743,13 @@
    "snippet": "دوستان امشب هم از ساعت ۲۲ تا ۲۴ حجم تبلیغات و پست‌های کانال بیشتر میشه. ممنون از همراهی و درکتون ❤️",
    "source": "@newscenter2020",
    "t": "2026-12-24T17:50:49+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "لینک دعوت",
+   "snippet": "🚨 وضعیت تعطیلی مدارس شنبه مشخص شد👇 https://t.me/+neNOBs_zkVwwOWMy",
+   "source": "@newscenter2020",
+   "t": "2026-12-24T18:35:57+00:00"
   }
  ],
  "version": 1
