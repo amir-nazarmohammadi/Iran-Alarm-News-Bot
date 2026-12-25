@@ -480,9 +480,9 @@
    }
   },
   "2026-12-25": {
-   "duplicates": 13,
+   "duplicates": 14,
    "failed": 0,
-   "published": 447,
+   "published": 449,
    "reasons": {
     "تبلیغات VPN و پروکسی": 1,
     "تبلیغات عمومی": 8,
@@ -510,9 +510,9 @@
      "rejected": 0
     },
     "@newscenter2020": {
-     "duplicates": 7,
+     "duplicates": 8,
      "failed": 0,
-     "published": 82,
+     "published": 84,
      "rejected": 10
     }
    }
@@ -540,8 +540,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-25T20:15:34+00:00",
- "last_run": "2026-12-25T20:15:34+00:00",
+ "last_publish": "2026-12-25T20:20:34+00:00",
+ "last_run": "2026-12-25T20:20:34+00:00",
  "recent_rejected": [
   {
    "detail": "",
