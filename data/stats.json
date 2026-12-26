@@ -484,7 +484,7 @@
   "2026-12-26": {
    "duplicates": 3,
    "failed": 0,
-   "published": 357,
+   "published": 358,
    "reasons": {
     "تبلیغات عمومی": 11,
     "دعوت تبلیغاتی": 1,
@@ -507,7 +507,7 @@
     "@km_ap": {
      "duplicates": 1,
      "failed": 0,
-     "published": 100,
+     "published": 101,
      "rejected": 5
     },
     "@newscenter2020": {
@@ -541,8 +541,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-26T19:15:56+00:00",
- "last_run": "2026-12-26T19:15:56+00:00",
+ "last_publish": "2026-12-26T19:20:24+00:00",
+ "last_run": "2026-12-26T19:20:24+00:00",
  "recent_rejected": [
   {
    "detail": "",
