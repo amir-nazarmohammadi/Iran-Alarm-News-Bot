@@ -484,7 +484,7 @@
   "2026-12-26": {
    "duplicates": 0,
    "failed": 0,
-   "published": 50,
+   "published": 52,
    "reasons": {
     "تبلیغات عمومی": 2,
     "لینک دعوت": 2
@@ -500,7 +500,7 @@
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 26,
+     "published": 28,
      "rejected": 0
     },
     "@km_ap": {
@@ -540,8 +540,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-26T05:56:21+00:00",
- "last_run": "2026-12-26T05:56:21+00:00",
+ "last_publish": "2026-12-26T06:01:43+00:00",
+ "last_run": "2026-12-26T06:01:43+00:00",
  "recent_rejected": [
   {
    "detail": "",
