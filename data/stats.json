@@ -484,13 +484,13 @@
   "2026-12-26": {
    "duplicates": 3,
    "failed": 0,
-   "published": 377,
+   "published": 381,
    "reasons": {
-    "تبلیغات عمومی": 11,
+    "تبلیغات عمومی": 12,
     "دعوت تبلیغاتی": 1,
     "لینک دعوت": 2
    },
-   "rejected": 14,
+   "rejected": 15,
    "sources": {
     "@IranianMinds": {
      "duplicates": 2,
@@ -501,7 +501,7 @@
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 159,
+     "published": 162,
      "rejected": 1
     },
     "@km_ap": {
@@ -513,8 +513,8 @@
     "@newscenter2020": {
      "duplicates": 0,
      "failed": 0,
-     "published": 61,
-     "rejected": 6
+     "published": 62,
+     "rejected": 7
     }
    }
   }
@@ -541,16 +541,9 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-26T19:45:27+00:00",
- "last_run": "2026-12-26T19:45:27+00:00",
+ "last_publish": "2026-12-26T19:55:33+00:00",
+ "last_run": "2026-12-26T19:55:33+00:00",
  "recent_rejected": [
-  {
-   "detail": "",
-   "reason": "دعوت تبلیغاتی",
-   "snippet": "​📌 جهت دریافت کانفیگ تست رایگان وارد ربات زیر شوید: 💎 @AbcCloud_Bot",
-   "source": "@newscenter2020",
-   "t": "2026-12-24T19:31:14+00:00"
-  },
   {
    "detail": "",
    "reason": "دعوت تبلیغاتی",
@@ -753,6 +746,13 @@
    "snippet": "حال‌وش: شهروندان زاهدان برای دریافت تنها دو کپسول گاز مایع، در سرمای زمستان ساعت‌ها در صف می‌مونن. ب",
    "source": "@newscenter2020",
    "t": "2026-12-26T19:05:26+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "تبلیغات عمومی",
+   "snippet": "🛍 بری بت، دنیای امکانات و آفرهای ‌جادویی ⁨ 🏆 بری بت، بهترین وبسایت حوزه پیش بینی و سرگرمی آنلاین 🎁 ش",
+   "source": "@newscenter2020",
+   "t": "2026-12-26T19:55:33+00:00"
   }
  ],
  "version": 1
