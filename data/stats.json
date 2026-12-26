@@ -484,12 +484,13 @@
   "2026-12-26": {
    "duplicates": 3,
    "failed": 0,
-   "published": 349,
+   "published": 351,
    "reasons": {
     "تبلیغات عمومی": 11,
+    "دعوت تبلیغاتی": 1,
     "لینک دعوت": 2
    },
-   "rejected": 13,
+   "rejected": 14,
    "sources": {
     "@IranianMinds": {
      "duplicates": 2,
@@ -500,20 +501,20 @@
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 146,
+     "published": 147,
      "rejected": 1
     },
     "@km_ap": {
      "duplicates": 1,
      "failed": 0,
-     "published": 96,
+     "published": 97,
      "rejected": 5
     },
     "@newscenter2020": {
      "duplicates": 0,
      "failed": 0,
      "published": 55,
-     "rejected": 5
+     "rejected": 6
     }
    }
   }
@@ -540,16 +541,9 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-26T19:00:30+00:00",
- "last_run": "2026-12-26T19:00:30+00:00",
+ "last_publish": "2026-12-26T19:05:26+00:00",
+ "last_run": "2026-12-26T19:05:26+00:00",
  "recent_rejected": [
-  {
-   "detail": "",
-   "reason": "لینک دعوت",
-   "snippet": "🚨 وضعیت تعطیلی مدارس شنبه مشخص شد👇 https://t.me/+neNOBs_zkVwwOWMy",
-   "source": "@newscenter2020",
-   "t": "2026-12-24T19:20:55+00:00"
-  },
   {
    "detail": "",
    "reason": "دعوت تبلیغاتی",
@@ -752,6 +746,13 @@
    "snippet": "💥 300 هزار تومان تخفیف اسنپ‌پی برای خدمات آچاره 🎁 🛠 از نظافت و اسباب‌کشی تا تعمیر لوازم خانگی و وسای",
    "source": "@km_ap",
    "t": "2026-12-26T18:30:20+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "دعوت تبلیغاتی",
+   "snippet": "حال‌وش: شهروندان زاهدان برای دریافت تنها دو کپسول گاز مایع، در سرمای زمستان ساعت‌ها در صف می‌مونن. ب",
+   "source": "@newscenter2020",
+   "t": "2026-12-26T19:05:26+00:00"
   }
  ],
  "version": 1
