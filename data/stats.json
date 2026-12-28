@@ -488,7 +488,7 @@
   "2026-12-29": {
    "duplicates": 0,
    "failed": 0,
-   "published": 23,
+   "published": 24,
    "reasons": {},
    "rejected": 0,
    "sources": {
@@ -513,7 +513,7 @@
     "@newscenter2020": {
      "duplicates": 0,
      "failed": 0,
-     "published": 7,
+     "published": 8,
      "rejected": 0
     }
    }
@@ -541,8 +541,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-28T21:33:38+00:00",
- "last_run": "2026-12-28T21:33:38+00:00",
+ "last_publish": "2026-12-28T21:43:35+00:00",
+ "last_run": "2026-12-28T21:43:35+00:00",
  "recent_rejected": [
   {
    "detail": "",
