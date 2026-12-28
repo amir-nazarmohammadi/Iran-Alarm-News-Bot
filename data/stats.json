@@ -488,20 +488,22 @@
   "2026-12-29": {
    "duplicates": 0,
    "failed": 0,
-   "published": 24,
-   "reasons": {},
-   "rejected": 0,
+   "published": 27,
+   "reasons": {
+    "لینک دعوت": 1
+   },
+   "rejected": 1,
    "sources": {
     "@IranianMinds": {
      "duplicates": 0,
      "failed": 0,
-     "published": 1,
-     "rejected": 0
+     "published": 3,
+     "rejected": 1
     },
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 10,
+     "published": 11,
      "rejected": 0
     },
     "@km_ap": {
@@ -541,16 +543,9 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-28T21:43:35+00:00",
- "last_run": "2026-12-28T21:43:35+00:00",
+ "last_publish": "2026-12-28T21:53:38+00:00",
+ "last_run": "2026-12-28T21:53:38+00:00",
  "recent_rejected": [
-  {
-   "detail": "",
-   "reason": "تبلیغات عمومی",
-   "snippet": "🛍 بری بت، دنیای امکانات و آفرهای ‌جادویی ⁨ 🏆 بری بت، بهترین وبسایت حوزه پیش بینی و سرگرمی آنلاین 🎁 ش",
-   "source": "@newscenter2020",
-   "t": "2026-12-26T14:36:53+00:00"
-  },
   {
    "detail": "",
    "reason": "تبلیغات عمومی",
@@ -753,6 +748,13 @@
    "snippet": "🛍 بری بت، دنیای امکانات و آفرهای ‌جادویی ⁨ 🏆 بری بت، بهترین وبسایت حوزه پیش بینی و سرگرمی آنلاین 🎁 ش",
    "source": "@newscenter2020",
    "t": "2026-12-28T20:10:55+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "لینک دعوت",
+   "snippet": "بچه ها اسم این بازی عبور مرغ از خیابون هست ویدئو نگاه کنید خیلی راحت 8 میلیون ازش سود گرفتیم😍 💵تبدیل",
+   "source": "@IranianMinds",
+   "t": "2026-12-28T21:53:27+00:00"
   }
  ],
  "version": 1
