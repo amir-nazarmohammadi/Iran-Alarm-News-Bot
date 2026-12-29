@@ -488,7 +488,7 @@
   "2026-12-30": {
    "duplicates": 0,
    "failed": 0,
-   "published": 19,
+   "published": 20,
    "reasons": {
     "تبلیغات عمومی": 1
    },
@@ -503,7 +503,7 @@
     "@km_ap": {
      "duplicates": 0,
      "failed": 0,
-     "published": 7,
+     "published": 8,
      "rejected": 0
     },
     "@newscenter2020": {
@@ -537,8 +537,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-29T21:46:25+00:00",
- "last_run": "2026-12-29T21:46:25+00:00",
+ "last_publish": "2026-12-29T21:51:25+00:00",
+ "last_run": "2026-12-29T21:51:25+00:00",
  "recent_rejected": [
   {
    "detail": "",
