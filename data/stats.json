@@ -488,7 +488,7 @@
   "2026-12-29": {
    "duplicates": 2,
    "failed": 0,
-   "published": 82,
+   "published": 88,
    "reasons": {
     "لینک دعوت": 1
    },
@@ -497,25 +497,25 @@
     "@IranianMinds": {
      "duplicates": 1,
      "failed": 0,
-     "published": 10,
+     "published": 11,
      "rejected": 1
     },
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 32,
+     "published": 35,
      "rejected": 0
     },
     "@km_ap": {
      "duplicates": 0,
      "failed": 0,
-     "published": 24,
+     "published": 25,
      "rejected": 0
     },
     "@newscenter2020": {
      "duplicates": 1,
      "failed": 0,
-     "published": 16,
+     "published": 17,
      "rejected": 0
     }
    }
@@ -543,8 +543,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-29T07:01:20+00:00",
- "last_run": "2026-12-29T07:01:20+00:00",
+ "last_publish": "2026-12-29T07:06:04+00:00",
+ "last_run": "2026-12-29T07:06:04+00:00",
  "recent_rejected": [
   {
    "detail": "",
