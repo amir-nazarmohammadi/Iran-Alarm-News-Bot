@@ -488,7 +488,7 @@
   "2026-12-30": {
    "duplicates": 3,
    "failed": 0,
-   "published": 224,
+   "published": 226,
    "reasons": {
     "تبلیغات عمومی": 4,
     "لینک دعوت": 2
@@ -498,13 +498,13 @@
     "@IranianMinds": {
      "duplicates": 1,
      "failed": 0,
-     "published": 31,
+     "published": 32,
      "rejected": 2
     },
     "@Politicalnewschannell": {
      "duplicates": 0,
      "failed": 0,
-     "published": 73,
+     "published": 74,
      "rejected": 0
     },
     "@km_ap": {
@@ -544,8 +544,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2026-12-30T15:48:02+00:00",
- "last_run": "2026-12-30T15:48:02+00:00",
+ "last_publish": "2026-12-30T15:58:11+00:00",
+ "last_run": "2026-12-30T15:58:11+00:00",
  "recent_rejected": [
   {
    "detail": "",
