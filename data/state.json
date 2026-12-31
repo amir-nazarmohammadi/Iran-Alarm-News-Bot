@@ -1,13 +1,11 @@
 {
   "last_ids": {
-    "@politicalnewschannell": 53271,
-    "@km_ap": 241863,
+    "@politicalnewschannell": 53272,
+    "@km_ap": 241864,
     "@iranianminds": 35130,
     "@newscenter2020": 80932
   },
   "fingerprints": [
-    "0c7473eb4a5cf0a48e3a9ff62b22448f2c434c5045c8ba257712b9adac0778fc",
-    "31b091e05378c3d0426c8921336df8f653ca46f8aba26440e7319771ebac1225",
     "7ea54f8f02bfb30d4b5cc03bc01dc344d8a9a62c62094731038611800b1348a0",
     "7d0329b716ec60a2de7f61db4295764bf35c7f80d9e9d63c4377d26c79dc0672",
     "de6dba6364552c15c1162adbfa04690d90824d604f8c685c51acb719d66c69c3",
@@ -20005,7 +20003,9 @@
     "1229b72c56ae7f8cc387c76da23d9dfc8fca076c45d49a86a9618d8b1e34105d",
     "fe2111f64a2299c362c2ace4ced4e928302aec8d42efb7758744e6a6ea89cf4f",
     "36ae9124132e2fe9b7874f681eaee1862d4b50d209f0a52572cd345846c9f0d1",
-    "8bbd1730898adfdeee2607753774c725dd6a70352fe2544aba8b2e4f873832a8"
+    "8bbd1730898adfdeee2607753774c725dd6a70352fe2544aba8b2e4f873832a8",
+    "9f3a6d32000bb9d2e16d45c6ffc99c502c9659621afb5c1f7dd2e27560a2086d",
+    "98b3bdda30572803f4bb03aee3de17e2d82fdf0d9e3ae38decacbea674db5123"
   ],
   "entities": {
     "@politicalnewschannell": {
