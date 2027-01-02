@@ -486,7 +486,7 @@
   "2027-01-02": {
    "duplicates": 30,
    "failed": 0,
-   "published": 1019,
+   "published": 1039,
    "reasons": {
     "تبلیغات VPN و پروکسی": 1,
     "تبلیغات عمومی": 1,
@@ -498,13 +498,13 @@
     "@IranianMinds": {
      "duplicates": 2,
      "failed": 0,
-     "published": 207,
+     "published": 213,
      "rejected": 0
     },
     "@Politicalnewschannell": {
      "duplicates": 2,
      "failed": 0,
-     "published": 377,
+     "published": 386,
      "rejected": 2
     },
     "@km_ap": {
@@ -516,7 +516,7 @@
     "@newscenter2020": {
      "duplicates": 19,
      "failed": 0,
-     "published": 235,
+     "published": 240,
      "rejected": 9
     }
    }
@@ -544,8 +544,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2027-01-02T01:57:59+00:00",
- "last_run": "2027-01-02T01:57:59+00:00",
+ "last_publish": "2027-01-02T02:02:30+00:00",
+ "last_run": "2027-01-02T02:02:30+00:00",
  "recent_rejected": [
   {
    "detail": "",
