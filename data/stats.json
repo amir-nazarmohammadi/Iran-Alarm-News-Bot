@@ -486,38 +486,38 @@
   "2027-01-02": {
    "duplicates": 39,
    "failed": 0,
-   "published": 1808,
+   "published": 1832,
    "reasons": {
     "تبلیغات VPN و پروکسی": 1,
     "تبلیغات عمومی": 1,
     "قمار و شرط‌بندی": 3,
-    "لینک دعوت": 9
+    "لینک دعوت": 10
    },
-   "rejected": 14,
+   "rejected": 15,
    "sources": {
     "@IranianMinds": {
      "duplicates": 2,
      "failed": 0,
-     "published": 375,
+     "published": 385,
      "rejected": 0
     },
     "@Politicalnewschannell": {
      "duplicates": 2,
      "failed": 0,
-     "published": 657,
+     "published": 661,
      "rejected": 2
     },
     "@km_ap": {
      "duplicates": 9,
      "failed": 0,
-     "published": 411,
+     "published": 415,
      "rejected": 0
     },
     "@newscenter2020": {
      "duplicates": 26,
      "failed": 0,
-     "published": 365,
-     "rejected": 12
+     "published": 371,
+     "rejected": 13
     }
    }
   }
@@ -544,16 +544,9 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2027-01-02T16:18:06+00:00",
- "last_run": "2027-01-02T16:18:06+00:00",
+ "last_publish": "2027-01-02T16:21:37+00:00",
+ "last_run": "2027-01-02T16:21:37+00:00",
  "recent_rejected": [
-  {
-   "detail": "",
-   "reason": "لینک دعوت",
-   "snippet": "🚨 وضعیت تعطیلی مدارس شنبه مشخص شد👇 https://t.me/+6g9tb6t9imJhNzI0",
-   "source": "@newscenter2020",
-   "t": "2026-12-31T19:42:35+00:00"
-  },
   {
    "detail": "",
    "reason": "تبلیغات عمومی",
@@ -756,6 +749,13 @@
    "snippet": "برید تو این چنل قدیمیمون که برای قطعی ها بود، چیزی وصل پیدا کنم میذارم👇 https://t.me/+BYXENGF_IzNlZD",
    "source": "@newscenter2020",
    "t": "2027-01-02T08:59:26+00:00"
+  },
+  {
+   "detail": "",
+   "reason": "لینک دعوت",
+   "snippet": "این چنل کانفیگ رایگان رو داشته باشید👇 https://t.me/+b2wuUFaXNbZmNWJl",
+   "source": "@newscenter2020",
+   "t": "2027-01-02T16:21:35+00:00"
   }
  ],
  "version": 1
