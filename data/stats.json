@@ -484,9 +484,9 @@
    }
   },
   "2027-01-02": {
-   "duplicates": 20,
+   "duplicates": 22,
    "failed": 0,
-   "published": 821,
+   "published": 838,
    "reasons": {
     "تبلیغات عمومی": 1,
     "قمار و شرط‌بندی": 3,
@@ -495,15 +495,15 @@
    "rejected": 9,
    "sources": {
     "@IranianMinds": {
-     "duplicates": 0,
+     "duplicates": 1,
      "failed": 0,
-     "published": 161,
+     "published": 166,
      "rejected": 0
     },
     "@Politicalnewschannell": {
      "duplicates": 1,
      "failed": 0,
-     "published": 288,
+     "published": 298,
      "rejected": 1
     },
     "@km_ap": {
@@ -513,9 +513,9 @@
      "rejected": 0
     },
     "@newscenter2020": {
-     "duplicates": 14,
+     "duplicates": 15,
      "failed": 0,
-     "published": 208,
+     "published": 210,
      "rejected": 8
     }
    }
@@ -543,8 +543,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2027-01-02T01:01:59+00:00",
- "last_run": "2027-01-02T01:01:59+00:00",
+ "last_publish": "2027-01-02T01:06:55+00:00",
+ "last_run": "2027-01-02T01:06:55+00:00",
  "recent_rejected": [
   {
    "detail": "",
