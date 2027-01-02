@@ -486,7 +486,7 @@
   "2027-01-02": {
    "duplicates": 39,
    "failed": 0,
-   "published": 1719,
+   "published": 1722,
    "reasons": {
     "تبلیغات VPN و پروکسی": 1,
     "تبلیغات عمومی": 1,
@@ -510,13 +510,13 @@
     "@km_ap": {
      "duplicates": 9,
      "failed": 0,
-     "published": 393,
+     "published": 395,
      "rejected": 0
     },
     "@newscenter2020": {
      "duplicates": 26,
      "failed": 0,
-     "published": 359,
+     "published": 360,
      "rejected": 12
     }
    }
@@ -544,8 +544,8 @@
    "t": "2026-12-03T19:28:07+00:00"
   }
  ],
- "last_publish": "2027-01-02T13:10:39+00:00",
- "last_run": "2027-01-02T13:10:39+00:00",
+ "last_publish": "2027-01-02T13:14:42+00:00",
+ "last_run": "2027-01-02T13:14:42+00:00",
  "recent_rejected": [
   {
    "detail": "",
